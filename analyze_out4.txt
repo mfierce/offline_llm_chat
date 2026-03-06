@@ -1,0 +1,46 @@
+Analyzing offline_llm_chat...                                   
+
+   info - Statements in an if should be enclosed in a block - lib\providers\theme_provider.dart:17:27 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\providers\theme_provider.dart:18:31 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\providers\theme_provider.dart:19:10 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\providers\theme_provider.dart:28:34 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\providers\theme_provider.dart:29:38 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\providers\theme_provider.dart:30:10 - curly_braces_in_flow_control_structures
+  error - Invalid constant value - lib\screens\chat_screen.dart:432:32 - invalid_constant
+  error - Invalid constant value - lib\screens\chat_screen.dart:451:20 - invalid_constant
+  error - Invalid constant value - lib\screens\chat_screen.dart:509:26 - invalid_constant
+  error - Invalid constant value - lib\screens\chat_screen.dart:518:22 - invalid_constant
+  error - Invalid constant value - lib\screens\chat_screen.dart:536:26 - invalid_constant
+  error - Invalid constant value - lib\screens\chat_screen.dart:807:16 - invalid_constant
+  error - Undefined name 'context' - lib\screens\chat_screen.dart:858:22 - undefined_identifier
+  error - Undefined name 'context' - lib\screens\chat_screen.dart:860:41 - undefined_identifier
+  error - Undefined name 'context' - lib\screens\chat_screen.dart:863:35 - undefined_identifier
+  error - Undefined name 'context' - lib\screens\chat_screen.dart:868:26 - undefined_identifier
+warning - Unused import: '../theme/app_theme.dart' - lib\screens\model_picker_screen.dart:6:8 - unused_import
+  error - Invalid constant value - lib\screens\model_picker_screen.dart:123:22 - invalid_constant
+  error - Invalid constant value - lib\screens\model_picker_screen.dart:184:30 - invalid_constant
+  error - Invalid constant value - lib\screens\model_picker_screen.dart:191:32 - invalid_constant
+  error - Invalid constant value - lib\screens\model_picker_screen.dart:222:22 - invalid_constant
+  error - Invalid constant value - lib\screens\model_picker_screen.dart:304:22 - invalid_constant
+  error - Invalid constant value - lib\screens\model_picker_screen.dart:327:24 - invalid_constant
+  error - Invalid constant value - lib\screens\model_picker_screen.dart:329:24 - invalid_constant
+  error - Invalid constant value - lib\screens\model_picker_screen.dart:363:26 - invalid_constant
+  error - Invalid constant value - lib\screens\model_picker_screen.dart:510:23 - invalid_constant
+  error - Invalid constant value - lib\widgets\app_drawer.dart:90:32 - invalid_constant
+  error - Undefined name 'context' - lib\widgets\app_drawer.dart:206:18 - undefined_identifier
+  error - Invalid constant value - lib\widgets\chat_bubble.dart:87:24 - invalid_constant
+  error - Undefined name 'context' - lib\widgets\chat_bubble.dart:219:22 - undefined_identifier
+  error - Undefined name 'context' - lib\widgets\chat_bubble.dart:269:36 - undefined_identifier
+warning - Unused import: '../theme/app_theme.dart' - lib\widgets\message_input.dart:3:8 - unused_import
+  error - Invalid constant value - lib\widgets\message_input.dart:66:16 - invalid_constant
+  error - Invalid constant value - lib\widgets\message_input.dart:126:36 - invalid_constant
+  error - Invalid constant value - lib\widgets\message_input.dart:173:36 - invalid_constant
+warning - Unused import: '../theme/app_theme.dart' - lib\widgets\model_selector.dart:4:8 - unused_import
+  error - Invalid constant value - lib\widgets\model_selector.dart:80:22 - invalid_constant
+  error - Invalid constant value - lib\widgets\model_selector.dart:110:16 - invalid_constant
+  error - Invalid constant value - lib\widgets\model_selector.dart:205:41 - invalid_constant
+  error - Invalid constant value - lib\widgets\model_selector.dart:287:28 - invalid_constant
+  error - Invalid constant value - lib\widgets\model_selector.dart:290:28 - invalid_constant
+warning - Unused import: '../theme/app_theme.dart' - lib\widgets\typing_indicator.dart:3:8 - unused_import
+
+42 issues found. (ran in 1.6s)

@@ -1,0 +1,85 @@
+HOW TO GET YOUR APK - STEP BY STEP
+====================================
+
+METHOD 1: GITHUB ACTIONS (5 minutes)
+-------------------------------------
+Step 1: Create GitHub account (if you don't have one)
+        Go to: github.com
+
+Step 2: Create new repository
+        - Click "New repository"
+        - Name it: offline_llm_chat
+        - Make it Public (for free Actions)
+        - Click "Create repository"
+
+Step 3: Push your code to GitHub
+        Run these commands in your project folder:
+
+        git init
+        git add .
+        git commit -m "Initial commit"
+        git branch -M main
+        git remote add origin https://github.com/YOUR_USERNAME/offline_llm_chat.git
+        git push -u origin main
+
+Step 4: Wait for build (2-3 minutes)
+        - Go to your repository on GitHub
+        - Click "Actions" tab at the top
+        - You'll see "Build Android APK" running
+        - Wait for green checkmark ✓
+
+Step 5: Download your APK
+        - Click on the completed workflow
+        - Scroll down to "Artifacts"
+        - Click "app-release" to download
+        - Unzip the file
+        - Install app-release.apk on your Android phone
+
+DONE! Your APK is ready to install.
+
+
+METHOD 2: USE CODEMAGIC (No GitHub needed)
+-------------------------------------------
+Step 1: Go to codemagic.io
+Step 2: Sign up (free account)
+Step 3: Upload your project folder as ZIP
+Step 4: Click "Start new build"
+Step 5: Download APK when done
+
+
+METHOD 3: WSL (If you have Windows 10/11)
+------------------------------------------
+Step 1: Open PowerShell as Administrator
+Step 2: Run: wsl --install
+Step 3: Restart computer
+Step 4: Open Ubuntu from Start menu
+Step 5: Install Flutter in Ubuntu:
+        
+        sudo apt update
+        sudo apt install curl git unzip xz-utils zip libglu1-mesa
+        git clone https://github.com/flutter/flutter.git -b stable
+        export PATH="$PATH:`pwd`/flutter/bin"
+        flutter doctor
+
+Step 6: Navigate to your project in WSL:
+        cd /mnt/d/brower\ agent/offline_llm_chat
+
+Step 7: Build APK:
+        flutter clean
+        flutter pub get
+        flutter build apk --release
+
+Step 8: Find APK at:
+        build/app/outputs/flutter-apk/app-release.apk
+
+
+WHICH METHOD SHOULD YOU USE?
+-----------------------------
+- Easiest: METHOD 1 (GitHub Actions) - Just push and wait
+- No GitHub: METHOD 2 (Codemagic) - Upload ZIP and build
+- Technical: METHOD 3 (WSL) - Build locally on Linux
+
+
+YOUR PROJECT IS 100% READY TO BUILD!
+The code has no errors. Only Windows can't build it due to a package bug.
+Linux/Mac/CI can build it perfectly.

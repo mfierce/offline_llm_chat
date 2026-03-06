@@ -1,0 +1,39 @@
+﻿
+Analyzing 
+offline_llm_chat...          
+                         
+warning - Unused import: 'pac
+kage:google_fonts/google_font
+s.dart' - lib\main.dart:2:8 
+- unused_import
+warning - Unused import: 
+'dart:math' - lib\screens\cha
+t_screen.dart:2:8 - 
+unused_import
+   info - 'withOpacity' is 
+deprecated and shouldn't be 
+used. Use .withValues() to 
+avoid precision loss - lib\wi
+dgets\chat_bubble.dart:58:50 
+- deprecated_member_use
+   info - 'withOpacity' is 
+deprecated and shouldn't be 
+used. Use .withValues() to 
+avoid precision loss - lib\wi
+dgets\chat_bubble.dart:112:46
+ - deprecated_member_use
+   info - 'withOpacity' is 
+deprecated and shouldn't be 
+used. Use .withValues() to 
+avoid precision loss - lib\wi
+dgets\chat_bubble.dart:156:53
+ - deprecated_member_use
+   info - 'withOpacity' is 
+deprecated and shouldn't be 
+used. Use .withValues() to 
+avoid precision loss - lib\wi
+dgets\typing_indicator.dart:6
+4:45 - deprecated_member_use
+6 issues found. (ran in 1.6s)
+
+
